@@ -8,7 +8,7 @@ The primary application is based on the [[KoolReport|https://www.koolreport.com/
 
 https://esfacts.org
 
-The file server application is based on the [[ProjectSend|https://www.projectsend.org/]] project.  The public interface to the files server is ocated here:
+The file server application is based on the [[ProjectSend|https://www.projectsend.org/]] project.  The public interface to the files server is located here:
 
 https://files.esfacts.org
 
