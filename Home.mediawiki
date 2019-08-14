@@ -5,11 +5,11 @@ ESFACTS.ORG is a suite of web-based tools to empower the English Shepherd commun
 System
 The system consists of two Linux Ubuntu web servers running Apache.  There servers are hosted at Digital Ocean's NYC data center.
 
-The primary application is based on [[KoolReport|https://www.koolreport.com/]].  It is located here: 
+The primary application is based on the [[KoolReport|https://www.koolreport.com/]] project.  The public interface to the primary application is located here: 
 
 https://esfacts.org
 
-The file server application is based on [[ProjectSend|https://www.projectsend.org/]].  It is located here:
+The file server application is based on the [[ProjectSend|https://www.projectsend.org/]] project.  The public interface to the files server is ocated here:
 
 https://files.esfacts.org
 
