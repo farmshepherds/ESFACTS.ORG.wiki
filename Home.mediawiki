@@ -12,7 +12,7 @@ The file server application is based on the [[ProjectSend|https://www.projectsen
 
 https://files.esfacts.org
 
-The English Shepherd Reference Library is the primary interface to the system
+The English Shepherd Reference Library is the primary application interface
 
 https://esfacts.org/escr/
 
