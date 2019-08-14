@@ -1,0 +1,13 @@
+Welcome to the ESFACTS.ORG wiki!
+
+ESFACTS.ORG is a suite of web-based tools to empower the English Shepherd community.
+
+System
+The system consists of two Linux Ubuntu web servers running Apache.  There servers are hosted at Digital Ocean's NYC data center for a cost of about $5 each per month.
+
+https://esfacts.org
+https://files.esfacts.org
+
+The English Shepherd Reference Library is the primary interface to the system
+
+https://esfacts.org/escr/
