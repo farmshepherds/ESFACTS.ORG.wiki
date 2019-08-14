@@ -11,3 +11,7 @@ https://files.esfacts.org
 The English Shepherd Reference Library is the primary interface to the system
 
 https://esfacts.org/escr/
+
+If you need support or would to request a feature, you may open an issue on our issues list here:
+
+https://github.com/farmshepherds/ESFACTS.ORG/issues
